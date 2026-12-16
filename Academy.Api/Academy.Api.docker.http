@@ -1,0 +1,33 @@
+@Host = http://localhost:8080
+
+GET {{Host}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{Host}}/api/items
+Content-Type: application/json
+
+{
+  "name": "M4A4 | Redline",
+  "price": 45.50
+}
+###
+
+POST {{Host}}/api/items
+Content-Type: application/json
+
+{
+  "name": "AK-47 | Vulcan",
+  "price": 120.00
+}
+
+###
+
+GET {{Host}}/api/items
+Accept: application/json
+
+###
+
+GET {{Host}}/api/items/1
+Accept: application/json
